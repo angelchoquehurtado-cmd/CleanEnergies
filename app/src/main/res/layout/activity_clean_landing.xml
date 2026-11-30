@@ -5,7 +5,9 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".CleanLanding">
+    tools:context=".CleanLanding"
+    android:background="@drawable/gradient"
+    >
 
     <androidx.constraintlayout.widget.Guideline
         android:id="@+id/guideline2"
@@ -36,6 +38,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="CleanEnergies"
+        android:textColor="@color/white"
         app:layout_constraintTop_toBottomOf="@id/imageView"
         app:layout_constraintEnd_toEndOf="@id/guideline3"
         app:layout_constraintStart_toStartOf="@id/guideline2"
@@ -45,7 +48,9 @@
         android:id="@+id/eslogan"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Eslogan"
+        android:text="Recicla por el planeta"
+        android:textColor="@color/white"
+
         app:layout_constraintTop_toBottomOf="@id/titulo"
         app:layout_constraintEnd_toEndOf="@id/guideline3"
         app:layout_constraintStart_toStartOf="@id/guideline2"
